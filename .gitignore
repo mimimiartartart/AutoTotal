@@ -1,0 +1,88 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+artifacts/
+publish/
+
+# Local workspace/tooling
+.appdata/
+.codex/
+.dotnet-home/
+.nuget/
+.tools/
+
+# Project support files
+README_EN.md
+LICENSE.txt
+NuGet.Config
+build.bat
+install-dotnet-sdk.ps1
+setup.iss
+atsetup.ico
+Setup/
+
+# Package and installer artifacts
+*.nupkg
+*.snupkg
+*.appx
+*.appxbundle
+*.appxupload
+Setup/*.exe
+Setup/*.msi
+Setup/*.zip
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.userosscache
+*.suo
+*.user
+*.userprefs
+*.rsuser
+*.sln.docstates
+*.vspscc
+*.vssscc
+*.VC.db
+*.VC.VC.opendb
+*.opensdf
+*.sdf
+*.ncb
+ipch/
+
+# Test and coverage
+TestResults/
+coverage*/
+*.coverage
+*.coveragexml
+
+# Logs, caches and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+*.tlog
+*.pidb
+*.svclog
+*.psess
+*.vsp
+*.vspx
+*.sap
+*.e2e
+*.pdb
+*.orig
+*.lastcodeanalysissucceeded
+
+# Local publish and signing settings
+*.pubxml
+*.publishproj
+*.publishsettings
+*.azurePubxml
+*.pfx
+
+# OS files
+Thumbs.db
+.DS_Store
